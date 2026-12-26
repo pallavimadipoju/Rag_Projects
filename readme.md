@@ -39,7 +39,6 @@ Open http://127.0.0.1:8000/docs
 Run `python testing.py`. Results are saved to `test_results.xlsx`.
 
 ## Known limitations
-- Some questions retrieve the wrong paragraphs (for example "Where does Arjun work?")
 - Only 2 chunks are retrieved, so "list all projects" cannot be fully answered
 - No chat memory or authentication
 
