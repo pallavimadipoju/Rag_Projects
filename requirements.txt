@@ -1,0 +1,7 @@
+numpy
+openai
+sentence-transformers
+fastapi
+uvicorn
+openpyxl
+deepeval

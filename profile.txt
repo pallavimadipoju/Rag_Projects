@@ -1,0 +1,23 @@
+About: My Name is ArjunRao.An AI engineer based in Hyderabad with 2 years of experience. He is interested in generative AI and backend development.
+
+Skills: Arjun's skills are Python, SQL, FastAPI, Docker, Git and PostgreSQL. He is currently learning LangGraph and vector databases.
+
+Experience: Arjun has worked at Nimbus Softworks (a fictional company) as a Python developer since July 2024. He builds REST APIs and reduced report generation time from 10 minutes to 2 minutes.
+
+Internship: Arjun did a 6 month data analyst internship at BluePeak Analytics in 2024, where he built sales dashboards in Power BI.
+
+Project HelpDesk Bot: A chatbot that answers employee HR questions from policy documents. Built with Python, FastAPI and Ollama. It handled 40 test questions with 34 correct answers.
+
+Project ExpenseTracker: A web app to record and categorise daily spending. Built with FastAPI, PostgreSQL and Docker.
+
+Project Resume Screener: A tool that ranks resumes against a job description using sentence embeddings. Built with sentence-transformers and Streamlit.
+
+Education: Arjun completed a B.Tech in Computer Science from Deccan Institute of Technology (fictional) in 2024 with a CGPA of 8.3.
+
+Certifications: Arjun holds the AWS Certified Cloud Practitioner certification, earned in 2025.
+
+Achievements: Arjun won second place in a college hackathon in 2023 for a crop disease detection app.
+
+Hobbies: Arjun enjoys playing badminton, reading technology blogs and cycling on weekends.
+
+Contact: Email arjun.rao@example.com. GitHub: github.com/arjun-rao-demo.
